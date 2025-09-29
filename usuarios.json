@@ -1,0 +1,10 @@
+[
+    {
+        "nombre": "Facundo",
+        "apellido": "Ferraris",
+        "puntaje":{
+            "Ajedrez": 1500,
+            "Go": 1500
+        }
+    }
+]
