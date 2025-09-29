@@ -4,3 +4,32 @@ ABM jugadores
 
 ABM partidas
 
+Mostrar Datos de Jugadores
+    Nombre
+    Apellido
+    Juegos
+        Ranking
+        Puntaje
+
+
+Mostrar Datos de Juegos
+    Nombre
+    Numero de Jugadores
+    Ranking
+
+Mostrar Ranking
+    Item/Nombre/Apellido/Puntaje
+
+--------------------
+HERRAMIENTAS
+
+Registrar Partida: aparecera en la seccion del juego donde se ingreso
+    Seleccionar Jugadores (los cargados en el json)/ Caso contrario, dar opcion de crear Jugador
+    Indicar quien gano/ tabla de posiciones.
+    *Se procesa la asignacion de puntos y se carga como registro de la partida
+
+Datos de Partida
+    Juego
+    Jugadores
+        Puntaje ELO ganado
+        Puntaje Previo a partido

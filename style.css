@@ -3,4 +3,48 @@
     width: 120px;
     height: 120px;
     color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+/* Estilos para el contenedor de usuarios */
+#contenedor {
+    max-width: 800px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.usuario {
+    background-color: #333;
+    width: 120px;
+    height: 120px;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+}
+
+.usuario h3 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.usuario p {
+    font-size: 0.8rem;
+    margin: 2px 0;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
 }
